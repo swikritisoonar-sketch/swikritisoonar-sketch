@@ -1,16 +1,23 @@
-## Hi there 👋
+## Hi, I am Swikriti Sunar 👋
 
-<!--
-**swikritisoonar-sketch/swikritisoonar-sketch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
 
-Here are some ideas to get you started:
+I am a Computer Science student at Leeds Beckett University.
+I am interested in technology, programming and software development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently Learning
+
+- 🔭 I’m currently working on Python Programming
+- 🌱 I’m currently learning Git and GitHub
+
+ ## Tools I am currently using
+
+- Visual Studio Code
+- GitHub Codespaces
+- Jupyter Notebook
+  
+## My Goals
+
+I aim to improve my programming skills, gain practical experience
+and develop my knowledge of software development.
+
